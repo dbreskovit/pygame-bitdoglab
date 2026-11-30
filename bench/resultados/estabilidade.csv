@@ -1,0 +1,4 @@
+minuto,host_enviadas,placa_recebidas,perdidas_host_placa,placa_enviadas,host_recebidas,perdidas_placa_host,invalidas_no_host,invalidas_na_placa,erros_na_placa,reconexoes,escritas_descartadas,quadros,travamentos,maior_quadro_ms,maior_silencio_ms,apertos_enviados,apertos_percebidos
+1,4137,4137,0,3621,3621,0,0,0,0,0,0,3617,0,18.0,17.1,30,39
+2,3795,3795,0,3331,3331,0,0,0,0,0,0,3324,0,18.0,17.0,27,28
+total,7932,7932,0,6952,6952,0,0,0,0,0,0,6941,0,18.0,17.1,57,67

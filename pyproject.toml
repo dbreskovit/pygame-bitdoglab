@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bitdoglab"
+version = "1.0.0"
+description = "Biblioteca Python para usar a BitDogLab como controle físico e dispositivo de resposta em jogos Pygame"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0-or-later" }
+authors = [{ name = "Diego Breskovit" }]
+keywords = ["bitdoglab", "pygame", "rp2040", "serial", "educacional"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment",
+    "Topic :: System :: Hardware",
+]
+dependencies = ["pyserial>=3.4"]
+
+[project.optional-dependencies]
+video = ["opencv-python", "pillow"]  # só para converter vídeos (reprodução não precisa)
+
+# Ambiente de desenvolvimento do uv (exemplos, bancadas e testes): `uv sync`
+# e `uv run` instalam este grupo por padrão, mas ele não vira dependência
+# da biblioteca, que continua precisando só do pyserial.
+[dependency-groups]
+dev = ["pillow>=10.4.0", "pygame>=2.6.1"]
+
+[project.scripts]
+bitdoglab-flash = "bitdoglab.flash:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

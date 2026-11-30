@@ -1,0 +1,25 @@
+pygame 2.6.1 (SDL 2.28.4, Python 3.8.0)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+sistema      Windows-10-10.0.22621-SP0
+processador  AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+python       3.8.0
+pyserial     3.5
+pygame       2.6.1
+porta        COM5
+firmware     1
+unique_id    5044506118927e1c
+
+- porta inexistente...
+    exceção BitDogLabError: Não foi possível abrir COM_INEXISTENTE_99: could not open port 'COM_IN  [recuperou: sim]
+- porta ocupada...
+    exceção BitDogLabError na 2ª abertura; a 1ª conexão seguiu funcionando  [recuperou: sim]
+- saturação do buffer...
+    5000 quadros em 38.0 s (131/s): 0 escritas descartadas, 0 reconexões, 0 frames perdidos; respondeu ao ping 0.08 s depois  [recuperou: sim]
+- mensagens inválidas...
+    lixo e checksum errado: 1 frame(s) descartado(s) pela placa, sem erro; frame truncado: a placa voltou a responder em 0.62 s  [recuperou: sim]
+- timeout da placa...
+    ping devolveu None em 1.00 s, sem exceção; leituras e escritas não bloquearam; listener reiniciado pelo script respondeu em 0.6 s  [recuperou: nao (exige reiniciar o listener)]
+- encerramento abrupto...
+    porta liberada pelo sistema; nova conexão respondeu em 0.05 s, mesmo com um frame truncado pendente  [recuperou: sim]
+
+Resultado: bench/resultados/comparacao/pico_COM5\robustez.csv

@@ -1,0 +1,3 @@
+modo,quadros,media_ms,p95_ms,maximo_ms,atrasados,api_media_ms,api_maximo_ms
+sem biblioteca,3626,16.54,17.05,17.59,0,0.000,0.000
+com biblioteca,3629,16.53,17.14,17.67,0,0.097,0.302

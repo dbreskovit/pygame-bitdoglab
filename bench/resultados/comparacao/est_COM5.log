@@ -1,0 +1,85 @@
+pygame 2.6.1 (SDL 2.28.4, Python 3.8.0)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+sistema      Windows-10-10.0.22621-SP0
+processador  AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+python       3.8.0
+pyserial     3.5
+pygame       2.6.1
+porta        COM5
+firmware     1
+unique_id    5044506118927e1c
+
+Rodando por 60 minutos. Não toque na placa; Ctrl+C encerra antes.
+
+  minuto   1 (faltam 59 min): 60/60 respostas, média 7.469 ms, perdidas 0, reconexões 0
+  minuto   2 (faltam 58 min): 60/60 respostas, média 7.53 ms, perdidas 0, reconexões 0
+  minuto   3 (faltam 57 min): 60/60 respostas, média 7.458 ms, perdidas 0, reconexões 0
+  minuto   4 (faltam 56 min): 60/60 respostas, média 7.487 ms, perdidas 0, reconexões 0
+  minuto   5 (faltam 55 min): 60/60 respostas, média 7.349 ms, perdidas 0, reconexões 0
+  minuto   6 (faltam 54 min): 60/60 respostas, média 7.373 ms, perdidas 0, reconexões 0
+  minuto   7 (faltam 53 min): 60/60 respostas, média 7.392 ms, perdidas 0, reconexões 0
+  minuto   8 (faltam 52 min): 60/60 respostas, média 7.332 ms, perdidas 0, reconexões 0
+  minuto   9 (faltam 51 min): 60/60 respostas, média 7.576 ms, perdidas 0, reconexões 0
+  minuto  10 (faltam 50 min): 60/60 respostas, média 7.297 ms, perdidas 0, reconexões 0
+  minuto  11 (faltam 49 min): 60/60 respostas, média 7.257 ms, perdidas 0, reconexões 0
+  minuto  12 (faltam 48 min): 60/60 respostas, média 7.35 ms, perdidas 0, reconexões 0
+  minuto  13 (faltam 47 min): 60/60 respostas, média 7.385 ms, perdidas 0, reconexões 0
+  minuto  14 (faltam 46 min): 60/60 respostas, média 7.257 ms, perdidas 0, reconexões 0
+  minuto  15 (faltam 45 min): 60/60 respostas, média 7.441 ms, perdidas 0, reconexões 0
+  minuto  16 (faltam 44 min): 60/60 respostas, média 7.47 ms, perdidas 0, reconexões 0
+  minuto  17 (faltam 43 min): 60/60 respostas, média 7.198 ms, perdidas 0, reconexões 0
+  minuto  18 (faltam 42 min): 60/60 respostas, média 7.427 ms, perdidas 0, reconexões 0
+  minuto  19 (faltam 41 min): 60/60 respostas, média 7.384 ms, perdidas 0, reconexões 0
+  minuto  20 (faltam 40 min): 60/60 respostas, média 7.419 ms, perdidas 0, reconexões 0
+  minuto  21 (faltam 39 min): 60/60 respostas, média 7.347 ms, perdidas 0, reconexões 0
+  minuto  22 (faltam 38 min): 60/60 respostas, média 7.276 ms, perdidas 0, reconexões 0
+  minuto  23 (faltam 37 min): 60/60 respostas, média 7.288 ms, perdidas 0, reconexões 0
+  minuto  24 (faltam 36 min): 60/60 respostas, média 7.307 ms, perdidas 0, reconexões 0
+  minuto  25 (faltam 35 min): 60/60 respostas, média 7.338 ms, perdidas 0, reconexões 0
+  minuto  26 (faltam 34 min): 60/60 respostas, média 7.307 ms, perdidas 0, reconexões 0
+  minuto  27 (faltam 33 min): 60/60 respostas, média 7.266 ms, perdidas 0, reconexões 0
+  minuto  28 (faltam 32 min): 60/60 respostas, média 7.263 ms, perdidas 0, reconexões 0
+  minuto  29 (faltam 31 min): 60/60 respostas, média 7.366 ms, perdidas 0, reconexões 0
+  minuto  30 (faltam 30 min): 60/60 respostas, média 7.42 ms, perdidas 0, reconexões 0
+  minuto  31 (faltam 29 min): 60/60 respostas, média 7.564 ms, perdidas 0, reconexões 0
+  minuto  32 (faltam 28 min): 60/60 respostas, média 7.254 ms, perdidas 0, reconexões 0
+  minuto  33 (faltam 27 min): 60/60 respostas, média 7.262 ms, perdidas 0, reconexões 0
+  minuto  34 (faltam 26 min): 60/60 respostas, média 7.372 ms, perdidas 0, reconexões 0
+  minuto  35 (faltam 25 min): 60/60 respostas, média 7.26 ms, perdidas 0, reconexões 0
+  minuto  36 (faltam 24 min): 60/60 respostas, média 7.331 ms, perdidas 0, reconexões 0
+  minuto  37 (faltam 23 min): 60/60 respostas, média 7.299 ms, perdidas 0, reconexões 0
+  minuto  38 (faltam 22 min): 60/60 respostas, média 7.338 ms, perdidas 0, reconexões 0
+  minuto  39 (faltam 21 min): 60/60 respostas, média 7.362 ms, perdidas 0, reconexões 0
+  minuto  40 (faltam 20 min): 60/60 respostas, média 7.372 ms, perdidas 0, reconexões 0
+  minuto  41 (faltam 19 min): 60/60 respostas, média 7.376 ms, perdidas 0, reconexões 0
+  minuto  42 (faltam 18 min): 60/60 respostas, média 7.24 ms, perdidas 0, reconexões 0
+  minuto  43 (faltam 17 min): 60/60 respostas, média 7.407 ms, perdidas 0, reconexões 0
+  minuto  44 (faltam 16 min): 60/60 respostas, média 7.364 ms, perdidas 0, reconexões 0
+  minuto  45 (faltam 15 min): 60/60 respostas, média 7.376 ms, perdidas 0, reconexões 0
+  minuto  46 (faltam 14 min): 60/60 respostas, média 7.344 ms, perdidas 0, reconexões 0
+  minuto  47 (faltam 13 min): 60/60 respostas, média 7.32 ms, perdidas 0, reconexões 0
+  minuto  48 (faltam 12 min): 60/60 respostas, média 7.317 ms, perdidas 0, reconexões 0
+  minuto  49 (faltam 11 min): 60/60 respostas, média 7.437 ms, perdidas 0, reconexões 0
+  minuto  50 (faltam 10 min): 60/60 respostas, média 7.382 ms, perdidas 0, reconexões 0
+  minuto  51 (faltam  9 min): 60/60 respostas, média 7.272 ms, perdidas 0, reconexões 0
+  minuto  52 (faltam  8 min): 60/60 respostas, média 7.394 ms, perdidas 0, reconexões 0
+  minuto  53 (faltam  7 min): 60/60 respostas, média 7.438 ms, perdidas 0, reconexões 0
+  minuto  54 (faltam  6 min): 60/60 respostas, média 7.371 ms, perdidas 0, reconexões 0
+  minuto  55 (faltam  5 min): 60/60 respostas, média 7.222 ms, perdidas 0, reconexões 0
+  minuto  56 (faltam  4 min): 60/60 respostas, média 7.457 ms, perdidas 0, reconexões 0
+  minuto  57 (faltam  3 min): 60/60 respostas, média 7.331 ms, perdidas 0, reconexões 0
+  minuto  58 (faltam  2 min): 60/60 respostas, média 7.279 ms, perdidas 0, reconexões 0
+  minuto  59 (faltam  1 min): 60/60 respostas, média 7.353 ms, perdidas 0, reconexões 0
+  minuto  60 (faltam  0 min): 60/60 respostas, média 7.394 ms, perdidas 0, reconexões 0
+
+minuto          total
+pedidos         3600
+respostas       3600
+media_ms        7.359
+maximo_ms       14.208
+placa_enviadas  227512
+host_recebidas  227512
+perdidas        0
+reconexoes      0
+
+Resultado: bench/resultados/comparacao/pico_COM5\estabilidade.csv

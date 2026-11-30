@@ -1,0 +1,6 @@
+evento,n,media_ms,mediana_ms,desvio_ms,minimo_ms,maximo_ms,p95_ms,perdidas,p95_dentro_do_limiar
+ping,200,1.587,1.531,0.411,1.001,2.674,2.263,0,sim
+saida_matriz,200,5.822,5.696,0.708,5.187,13.581,6.608,0,sim
+saida_buzzer,200,2.274,2.171,0.705,1.602,10.148,3.078,0,sim
+entrada_botao,200,9.427,9.555,4.526,1.842,17.094,16.283,0,sim
+entrada_joystick,200,9.227,9.259,4.491,1.706,17.598,16.104,0,sim

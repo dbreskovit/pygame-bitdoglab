@@ -1,0 +1,8 @@
+cenario,comportamento_observado,recuperou_sem_intervencao
+porta inexistente,exceção BitDogLabError: Não foi possível abrir COM_INEXISTENTE_99: could not open port 'COM_IN,sim
+porta ocupada,exceção BitDogLabError na 2ª abertura; a 1ª conexão seguiu funcionando,sim
+saturação do buffer,"5000 quadros em 38.0 s (131/s): 0 escritas descartadas, 0 reconexões, 0 frames perdidos; respondeu ao ping 0.08 s depois",sim
+mensagens inválidas,"lixo e checksum errado: 1 frame(s) descartado(s) pela placa, sem erro; frame truncado: a placa voltou a responder em 0.62 s",sim
+timeout da placa,"ping devolveu None em 1.00 s, sem exceção; leituras e escritas não bloquearam; listener reiniciado pelo script respondeu em 0.6 s",nao (exige reiniciar o listener)
+encerramento abrupto,"porta liberada pelo sistema; nova conexão respondeu em 0.05 s, mesmo com um frame truncado pendente",sim
+desconexão física,desconexão percebida; leitura e escrita sem exceção; reconectou sozinha 5.6 s depois e respondeu ao ping (reconexões: 1),sim
